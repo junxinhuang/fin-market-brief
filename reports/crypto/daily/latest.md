@@ -1,14 +1,14 @@
 # 每日加密交易决策
 
-生成时间：2026/12/07 17:51:02 北京时间
+生成时间：2026/12/08 11:01:18 北京时间
 覆盖资产：BTC / ETH / SOL / 热门永续候选
 
 ## 1. 总判断
 
-- 市场状态：震荡
-- 今日主策略：主策略是等待确认，围绕支撑/压力做小仓区间，不做方向重注。
-- 风险偏好：mixed。跨资产信号混合，crypto 方向主要看 BTC 结构、funding/OI 和新闻催化。
-- 情绪代理：Fear & Greed 6 / Extreme Fear；ETH gas 0.1675 gwei，链上交易很便宜，gas 本身不是风险源。
+- 市场状态：震荡偏空但不追空
+- 今日主策略：主策略是反弹做空弱势币，避免在刚强平后追空。
+- 风险偏好：risk-on。美股/信用/美元组合偏支持风险资产，crypto 多头信号质量可上调一级，但仍需合约数据确认。
+- 情绪代理：Fear & Greed 7 / Extreme Fear；ETH gas 0.1686 gwei，链上交易很便宜，gas 本身不是风险源。
 - 杠杆状态：Coinalyze 多空比和 OI history 已纳入；强平使用已发生强平流，不使用伪 heatmap。
 - 仓位建议：总仓位 0%-20%，单笔 2%-5%，中间位置不开重仓。
 - 置信度：中等偏低到中等。原因是核心合约数据已接入，但 true liquidation heatmap、ETF flow、社交情绪仍缺。
@@ -28,94 +28,91 @@
 预测市场入口：接口入口：https://gamma-api.polymarket.com/markets?active=true&closed=false&search=<query>；当前环境偶发超时，查询时需重试。。
 
 主要新闻：
-- Cointelegraph: Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare (Mon, 07 Dec 2026 08:40:22 +0000)
-- Cointelegraph: BN254 explained: What Ethereum’s warning means for crypto (Mon, 07 Dec 2026 06:00:11 +0000)
-- Cointelegraph: Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says (Sun, 06 Dec 2026 23:49:31 +0000)
-- Decrypt: This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop (Sun, 06 Dec 2026 16:01:03 +0000)
-- Decrypt: Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw (Sun, 06 Dec 2026 15:18:20 +0000)
+- Cointelegraph: Tornado Cash bleeds $44M after Ethereum’s cryptography warning (Tue, 08 Dec 2026 00:57:41 +0000)
+- Decrypt: Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens (Mon, 07 Dec 2026 22:31:03 +0000)
+- Cointelegraph: Bitcoin treasury firms split on strategy amid market downturn (Mon, 07 Dec 2026 22:18:21 +0000)
+- Cointelegraph: Bitcoin regains ground as investors weigh quantum risks, Fed decision (Mon, 07 Dec 2026 21:21:48 +0000)
+- Decrypt: Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears (Mon, 07 Dec 2026 20:33:41 +0000)
 
 交易含义：新闻如果只带来短线拉升，但 OI 上升、long ratio 偏高且价格不再创新高，容易变成反弹末端；如果新闻后价格守住 VWAP 并且回踩缩量，则更像可交易的修复。
 
 ## 4. BTC
 
-- 实时价格：48,166，24h 相对 prevDay：+7.93%
-- 成交/持仓：24h notional volume $4.71B，base volume 101K BTC，Hyperliquid OI 48.6K BTC；Coinalyze OI 24h 缺失/未验证。
-- 7d/30d背景：短中期仍弱；7d -19.17%，区间 40,806-61,495，位置 35.6%，VWAP 49,027；30d -36.50%，区间 40,806-76,173，位置 20.8%，VWAP 57,506
-- 1h结构：阴线 O:48,554 H:48,732 L:48,111 C:48,165，VWAP上方，VWAP 45,992
-- 4h结构：阳线 O:47,841 H:48,732 L:47,840 C:48,165，VWAP下方，VWAP 51,214
-- 1d结构：阳线 O:46,405 H:48,732 L:45,872 C:48,165，VWAP下方，VWAP 60,431
-- funding/premium：funding -<0.1%，premium -<0.1%
+- 实时价格：46,871，24h 相对 prevDay：-0.80%
+- 成交/持仓：24h notional volume $4.73B，base volume 99.7K BTC，Hyperliquid OI 47.0K BTC；Coinalyze OI 24h 缺失/未验证。
+- 7d/30d背景：短中期仍弱；7d -21.44%，区间 40,806-60,743，位置 30.4%，VWAP 48,082；30d -37.35%，区间 40,806-75,585，位置 17.4%，VWAP 57,027
+- 1h结构：阳线 O:46,822 H:46,891 L:46,800 C:46,880，VWAP下方，VWAP 47,176
+- 4h结构：阴线 O:47,413 H:47,550 L:46,727 C:46,874，VWAP下方，VWAP 50,509
+- 1d结构：阴线 O:47,413 H:47,550 L:46,727 C:46,874，VWAP下方，VWAP 59,882
+- funding/premium：funding +<0.1%，premium -<0.1%
 - Coinalyze long/short：缺失/未验证
-- 估算多/空持仓：总 OI $2.34B；估多仓 $0；估空仓 $0。估算：Hyperliquid OI × 标记价 × Coinalyze 多空占比；不等同真实仓位分布或强平热力图。
-- 估算强平价带：10x 多/空 43,349 / 52,983；25x 多/空 46,239 / 50,093；50x 多/空 47,203 / 49,129。未计维护保证金、真实入场分布和逐仓/全仓差异。
+- 估算多/空持仓：总 OI $2.20B；估多仓 $0；估空仓 $0。估算：Hyperliquid OI × 标记价 × Coinalyze 多空占比；不等同真实仓位分布或强平热力图。
+- 估算强平价带：10x 多/空 42,184 / 51,558；25x 多/空 44,996 / 48,746；50x 多/空 45,934 / 47,808。未计维护保证金、真实入场分布和逐仓/全仓差异。
 - 近6小时强平流：long liq 0.0000，short liq 0.0000。这是已发生强平流，不是热力图。
-- 盘口深度/spread：bid 48,165 / ask 48,166，spread 1.0000 (0.0021%)，top20 bid 34.92 / ask 52.51，卖盘更厚，反弹上方抛压更明显
-- 支撑：47,840-48,111
-- 压力：48,644-48,732
-- 判断：震荡。24h 价格走强；价格站在1h VWAP上方；价格低于4h VWAP；价格仍低于30d日线VWAP，中期反弹尚未确认反转
-- 策略：区间交易或等待突破/跌破确认
-- 触发条件：突破 48,644-48,732 或跌破 47,840-48,111 后等反抽/回踩确认。
-- 失效条件：区间上下沿被放量突破。
+- 盘口深度/spread：bid 46,874 / ask 46,880，spread 6.0000 (0.0128%)，top20 bid 20.62 / ask 84.45，卖盘更厚，反弹上方抛压更明显
+- 支撑：46,800-46,812
+- 压力：48,273-48,732
+- 判断：偏空。价格低于1h VWAP；价格低于4h VWAP；价格仍低于30d日线VWAP，中期反弹尚未确认反转
+- 策略：反弹压力失败后做空，不在支撑位追空
+- 触发条件：反弹 48,273-48,732 失败，1h 收不回 VWAP 后试空。
+- 失效条件：放量站上 48,273-48,732 且 short liquidation 扩大。
 
 ## 5. ETH
 
-- 实时价格：1,505，24h 相对 prevDay：+6.99%
-- 成交/持仓：24h notional volume $1.20B，base volume 829K ETH，Hyperliquid OI 795K ETH；Coinalyze OI 24h 缺失/未验证。
-- 7d/30d背景：短线反弹，但仍低于30d成本区；7d -9.59%，区间 1,243-1,726，位置 54.3%，VWAP 1,485；30d -32.78%，区间 1,243-2,245，位置 26.2%，VWAP 1,690
-- 1h结构：阳线 O:1,504 H:1,518 L:1,501 C:1,505，VWAP上方，VWAP 1,431
-- 4h结构：阳线 O:1,489 H:1,518 L:1,488 C:1,505，VWAP下方，VWAP 1,508
-- 1d结构：阳线 O:1,431 H:1,518 L:1,416 C:1,505，VWAP下方，VWAP 1,808
+- 实时价格：1,431，24h 相对 prevDay：-2.64%
+- 成交/持仓：24h notional volume $1.13B，base volume 766K ETH，Hyperliquid OI 744K ETH；Coinalyze OI 24h 缺失/未验证。
+- 7d/30d背景：短中期仍弱；7d -13.93%，区间 1,243-1,698，位置 41.3%，VWAP 1,464；30d -32.68%，区间 1,243-2,159，位置 20.5%，VWAP 1,672
+- 1h结构：阳线 O:1,429 H:1,431 L:1,427 C:1,431，VWAP下方，VWAP 1,460
+- 4h结构：阴线 O:1,442 H:1,446 L:1,427 C:1,431，VWAP下方，VWAP 1,499
+- 1d结构：阴线 O:1,442 H:1,446 L:1,427 C:1,431，VWAP下方，VWAP 1,792
 - funding/premium：funding +<0.1%，premium -<0.1%
 - Coinalyze long/short：缺失/未验证
-- 估算多/空持仓：总 OI $1.20B；估多仓 $0；估空仓 $0。估算：Hyperliquid OI × 标记价 × Coinalyze 多空占比；不等同真实仓位分布或强平热力图。
-- 估算强平价带：10x 多/空 1,355 / 1,656；25x 多/空 1,445 / 1,565；50x 多/空 1,475 / 1,535。未计维护保证金、真实入场分布和逐仓/全仓差异。
+- 估算多/空持仓：总 OI $1.07B；估多仓 $0；估空仓 $0。估算：Hyperliquid OI × 标记价 × Coinalyze 多空占比；不等同真实仓位分布或强平热力图。
+- 估算强平价带：10x 多/空 1,288 / 1,574；25x 多/空 1,374 / 1,488；50x 多/空 1,402 / 1,460。未计维护保证金、真实入场分布和逐仓/全仓差异。
 - 近6小时强平流：long liq 0.0000，short liq 0.0000。这是已发生强平流，不是热力图。
-- 盘口深度/spread：bid 1,505 / ask 1,505，spread 0.1000 (0.0066%)，top20 bid 5.96K / ask 6.35K，买卖盘接近平衡
-- 支撑：1,488-1,501
-- 压力：1,510-1,518
-- 判断：震荡。24h 价格走强；价格站在1h VWAP上方；价格低于4h VWAP；价格仍低于30d日线VWAP，中期反弹尚未确认反转
-- 策略：区间交易或等待突破/跌破确认
-- 触发条件：突破 1,510-1,518 或跌破 1,488-1,501 后等反抽/回踩确认。
-- 失效条件：区间上下沿被放量突破。
+- 盘口深度/spread：bid 1,431 / ask 1,431，spread 0.1000 (0.0070%)，top20 bid 7.81K / ask 6.23K，买盘更厚，短线回踩承接较好
+- 支撑：1,427-1,429
+- 压力：1,484-1,518
+- 判断：偏空。24h 价格偏弱；价格低于1h VWAP；价格低于4h VWAP；价格仍低于30d日线VWAP，中期反弹尚未确认反转
+- 策略：反弹压力失败后做空，不在支撑位追空
+- 触发条件：反弹 1,484-1,518 失败，1h 收不回 VWAP 后试空。
+- 失效条件：放量站上 1,484-1,518 且 short liquidation 扩大。
 
 ## 6. SOL
 
-- 实时价格：62.75，24h 相对 prevDay：+5.62%
-- 成交/持仓：24h notional volume $253M，base volume 4.12M SOL，Hyperliquid OI 4.37M SOL；Coinalyze OI 24h 缺失/未验证。
-- 7d/30d背景：短中期仍弱；7d -13.48%，区间 51.97-74.23，位置 48.5%，VWAP 62.84；30d -30.08%，区间 51.97-90.00，位置 28.4%，VWAP 70.36
-- 1h结构：阳线 O:62.58 H:62.94 L:62.39 C:62.77，VWAP上方，VWAP 60.39
-- 4h结构：阳线 O:61.68 H:62.94 L:61.67 C:62.77，VWAP下方，VWAP 63.57
-- 1d结构：阳线 O:61.18 H:62.94 L:60.31 C:62.77，VWAP下方，VWAP 74.96
-- funding/premium：funding -<0.1%，premium -<0.1%
+- 实时价格：59.29，24h 相对 prevDay：-3.91%
+- 成交/持仓：24h notional volume $288M，base volume 4.72M SOL，Hyperliquid OI 4.26M SOL；Coinalyze OI 24h 缺失/未验证。
+- 7d/30d背景：短中期仍弱；7d -18.16%，区间 51.97-73.71，位置 33.7%，VWAP 61.99；30d -31.46%，区间 51.97-88.42，位置 20.1%，VWAP 69.56
+- 1h结构：阳线 O:59.12 H:59.29 L:59.06 C:59.29，VWAP下方，VWAP 61.04
+- 4h结构：阳线 O:59.11 H:59.76 L:58.65 C:59.29，VWAP下方，VWAP 62.99
+- 1d结构：阳线 O:59.11 H:59.76 L:58.65 C:59.29，VWAP下方，VWAP 74.24
+- funding/premium：funding +<0.1%，premium -<0.1%
 - Coinalyze long/short：缺失/未验证
-- 估算多/空持仓：总 OI $274M；估多仓 $0；估空仓 $0。估算：Hyperliquid OI × 标记价 × Coinalyze 多空占比；不等同真实仓位分布或强平热力图。
-- 估算强平价带：10x 多/空 56.47 / 69.02；25x 多/空 60.24 / 65.25；50x 多/空 61.49 / 64.00。未计维护保证金、真实入场分布和逐仓/全仓差异。
+- 估算多/空持仓：总 OI $253M；估多仓 $0；估空仓 $0。估算：Hyperliquid OI × 标记价 × Coinalyze 多空占比；不等同真实仓位分布或强平热力图。
+- 估算强平价带：10x 多/空 53.36 / 65.21；25x 多/空 56.91 / 61.66；50x 多/空 58.10 / 60.47。未计维护保证金、真实入场分布和逐仓/全仓差异。
 - 近6小时强平流：long liq 0.0000，short liq 0.0000。这是已发生强平流，不是热力图。
-- 盘口深度/spread：bid 62.77 / ask 62.77，spread 0.0010 (0.0016%)，top20 bid 13.9K / ask 2.17K，买盘更厚，短线回踩承接较好
-- 支撑：61.67-62.39
-- 压力：62.94-62.95
-- 判断：震荡。24h 价格走强；价格站在1h VWAP上方；价格低于4h VWAP；价格仍低于30d日线VWAP，中期反弹尚未确认反转
-- 策略：区间交易或等待突破/跌破确认
-- 触发条件：突破 62.94-62.95 或跌破 61.67-62.39 后等反抽/回踩确认。
-- 失效条件：区间上下沿被放量突破。
+- 盘口深度/spread：bid 59.29 / ask 59.29，spread 0.0010 (0.0017%)，top20 bid 2.74K / ask 5.26K，卖盘更厚，反弹上方抛压更明显
+- 支撑：59.12-59.21
+- 压力：62.20-62.94
+- 判断：偏空。24h 价格偏弱；价格低于1h VWAP；价格低于4h VWAP；价格仍低于30d日线VWAP，中期反弹尚未确认反转
+- 策略：反弹压力失败后做空，不在支撑位追空
+- 触发条件：反弹 62.20-62.94 失败，1h 收不回 VWAP 后试空。
+- 失效条件：放量站上 62.20-62.94 且 short liquidation 扩大。
 
 ## 7. 热门叙事币
 
 | 币种 |热度分 |24h |成交额 |OI |funding |处理 |
 | --- |--- |--- |--- |--- |--- |--- |
-| STRK |95.6 |-14.54% |$62.1M |$18.6M |-<0.1% |可交易：高成交/高OI/有波动，等待技术位确认 |
-| kPEPE |95.4 |+16.81% |$21.6M |$13.7M |-<0.1% |只观察：衍生品拥挤或溢价异常 |
-| XRP |92.7 |+8.78% |$51.8M |$52.2M |-<0.1% |可交易：高成交/高OI/有波动，等待技术位确认 |
-| XMR |90.6 |+11.89% |$32.5M |$36.8M |+<0.1% |可交易：高成交/高OI/有波动，等待技术位确认 |
-| WLD |88.4 |+7.07% |$7.26M |$18.4M |-<0.1% |可交易：高成交/高OI/有波动，等待技术位确认 |
-| LIT |86.4 |-6.88% |$16.1M |$54.9M |+<0.1% |可交易：高成交/高OI/有波动，等待技术位确认 |
-| MET |86.3 |+19.71% |$2.71M |$1.76M |-<0.1% |不碰：流动性/OI 偏低 |
-| DOGE |86.1 |+8.43% |$17.3M |$20.7M |-<0.1% |可交易：高成交/高OI/有波动，等待技术位确认 |
+| HYPE |92.7 |-6.63% |$502M |$1.09B |+<0.1% |可交易：高成交/高OI/有波动，等待技术位确认 |
+| XPL |92.5 |+6.92% |$9.86M |$10.7M |-<0.1% |可交易：高成交/高OI/有波动，等待技术位确认 |
+| ZEC |92.3 |-5.93% |$280M |$196M |+<0.1% |可交易：高成交/高OI/有波动，等待技术位确认 |
+| STRK |92.1 |+13.82% |$42.4M |$20.7M |+<0.1% |可交易：高成交/高OI/有波动，等待技术位确认 |
+| XMR |90.6 |+6.56% |$23.2M |$35.7M |+<0.1% |可交易：高成交/高OI/有波动，等待技术位确认 |
+| AZTEC |89.4 |+31.26% |$5.93M |$1.76M |-0.207% |不碰：流动性/OI 偏低 |
+| LIT |89.3 |-10.26% |$16.5M |$50.0M |+<0.1% |可交易：高成交/高OI/有波动，等待技术位确认 |
+| XTEN |88.7 |+20.04% |$1.54M |$5.08M |+<0.1% |不碰：流动性/OI 偏低 |
 
 热门币结论：只把前排当候选，不直接追。优先选择“高成交 + 高OI + funding不过热 + 有新闻叙事”的币；被脚本标成“不碰”的币，即使涨幅大也先排除。
-
-热门币相关新闻：
-- Decrypt: Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP (Sat, 05 Dec 2026 17:01:02 +0000)
 
 ## 8. 仓位与执行
 
