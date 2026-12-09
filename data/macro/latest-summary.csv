@@ -1,9 +1,9 @@
 priority,id,label,region,theme,status,points,first_date,latest_date,latest_value,display_frequency,availability
 1,us_fed_funds_rate,Fed Funds Rate,US,rates,ok,869,1954-07-01,2026-11-01,3.88,month,stable
-2,us_policy_rate_expectations,Policy Expectations Proxy: 2Y-Fed Funds Spread,US,rates,ok,2500,2016-12-05,2026-12-04,0.9100000000000001,week,proxy
-3,us_10y_treasury_yield,10Y Treasury Yield,US,rates,ok,2500,2016-12-05,2026-12-04,5.01,week,stable
-4,us_10y_real_yield,10Y Real Yield,US,rates,ok,2500,2016-12-05,2026-12-04,2.9,week,stable
-5,us_2y10y_spread,10Y-2Y Treasury Spread,US,rates,ok,2500,2016-12-06,2026-12-07,0.22,week,stable
+2,us_policy_rate_expectations,Policy Expectations Proxy: 2Y-Fed Funds Spread,US,rates,ok,2500,2016-12-06,2026-12-07,0.9100000000000001,week,proxy
+3,us_10y_treasury_yield,10Y Treasury Yield,US,rates,ok,2500,2016-12-06,2026-12-07,5.01,week,stable
+4,us_10y_real_yield,10Y Real Yield,US,rates,ok,2500,2016-12-06,2026-12-07,2.89,week,stable
+5,us_2y10y_spread,10Y-2Y Treasury Spread,US,rates,ok,2500,2016-12-07,2026-12-08,0.18,week,stable
 6,us_dxy,US Dollar Index Proxy,US,fx,ok,2500,2016-11-28,2026-12-04,124.5892,week,proxy
 7,us_real_gdp_growth,Real GDP Growth,US,growth,ok,319,1947-01-01,2026-07-01,24665.201,quarter,stable
 8,us_ism_manufacturing_pmi,ISM Manufacturing PMI,US,growth,ok,669,1970-01-01,2025-09-02,48.7,month,stable
@@ -19,7 +19,7 @@ priority,id,label,region,theme,status,points,first_date,latest_date,latest_value
 18,us_m2_yoy,M2 YoY,US,liquidity,ok,814,1959-01-01,2026-10-01,23532.8,month,stable
 19,us_fed_balance_sheet,Fed Balance Sheet,US,liquidity,ok,1251,2002-12-18,2026-12-02,6737773.0,week,stable
 20,us_bank_reserves,Bank Reserves,US,liquidity,ok,1251,2002-12-18,2026-12-02,2905422.0,week,stable
-21,us_high_yield_spread,High Yield Spread,US,credit,ok,784,2023-12-08,2026-12-04,3.55,week,stable
+21,us_high_yield_spread,High Yield Spread,US,credit,ok,784,2023-12-11,2026-12-07,3.63,week,stable
 22,us_sp500_forward_pe,S&P 500 Valuation Proxy,US,equity_valuation,ok,39,2017-01-01,2026-07-01,1.8586537630434588,month,proxy
 23,us_sp500_eps_growth,Earnings Cycle Proxy: Corporate Profits YoY,US,equity_earnings,ok,315,1948-01-01,2026-07-01,18.335606292177097,quarter,proxy
 24,us_30y_mortgage_rate,30Y Mortgage Rate,US,real_estate,ok,2500,1979-01-12,2026-12-03,7.21,week,stable
@@ -42,30 +42,30 @@ priority,id,label,region,theme,status,points,first_date,latest_date,latest_value
 41,cn_ppi_yoy,PPI YoY,China,inflation,stale_cache,250,2006-01-01,2026-10-01,5.7,month,stable
 42,cn_retail_sales_yoy,Retail Sales YoY,China,consumption,stale_cache,191,2008-01-01,2026-05-01,-0.6,month,stable
 43,cn_exports_yoy,Exports YoY,China,trade,ok,227,2008-01-01,2026-11-01,30.2,month,stable
-44,cn_usdcny,USD/CNY,China,fx,ok,2500,2016-11-17,2026-11-23,6.6643,week,stable
+44,cn_usdcny,USD/CNY,China,fx,ok,2500,2016-11-30,2026-12-04,6.6701,week,stable
 45,cn_10y_gov_bond_yield,China 10Y Government Bond Yield,China,rates,ok,2500,2016-03-07,2026-03-04,1.78,week,proxy
-46,eu_ecb_policy_rate,ECB Deposit Facility Rate,Europe,rates,ok,2500,2020-02-03,2026-12-07,2.5,month,stable
+46,eu_ecb_policy_rate,ECB Deposit Facility Rate,Europe,rates,ok,2500,2020-02-04,2026-12-08,2.5,month,stable
 47,eu_core_hicp,Eurozone Core HICP,Europe,inflation,ok,289,2001-12-01,2025-12-01,2.3,month,stable
-48,eu_eurusd,EUR/USD,Europe,fx,ok,2500,2016-11-17,2026-11-23,1.0894,week,stable
+48,eu_eurusd,EUR/USD,Europe,fx,ok,2500,2016-11-30,2026-12-04,1.0841,week,stable
 49,eu_composite_pmi,Eurozone Growth Sentiment Proxy,Europe,growth,ok,469,1985-01-01,2024-01-01,99.13425,month,proxy
 50,de_manufacturing_pmi,Germany Industrial Cycle Proxy,Europe,growth,ok,783,1959-01-01,2024-03-01,-4.444447231425364,month,proxy
 51,jp_10y_jgb_yield,Japan 10Y JGB Yield,Japan,rates,ok,454,1989-01-01,2026-10-01,2.755,week,stable
-52,jp_usdjpy,USD/JPY,Japan,fx,ok,2500,2016-11-17,2026-11-23,159.28,week,stable
+52,jp_usdjpy,USD/JPY,Japan,fx,ok,2500,2016-11-30,2026-12-04,160.55,week,stable
 53,global_manufacturing_pmi,Global Manufacturing PMI,Global,growth,ok,669,1970-01-01,2025-09-01,49.253846153846155,month,proxy
 54,global_brent_oil,Brent Oil,Global,commodities,ok,2500,2017-01-25,2026-12-01,98.28,week,stable
 55,global_copper_price,Copper Price,Global,commodities,ok,418,1992-01-01,2026-10-01,14507.9736363636,month,stable
 56,xasset_gold_price,Gold Price,CrossAsset,precious_metals,ok,2500,2016-12-27,2026-12-07,346.38,week,stable
-57,xasset_vix,VIX,CrossAsset,risk,ok,2500,2017-02-14,2026-12-04,21.67,week,stable
-58,xasset_move_index,Treasury Rate Volatility Proxy,CrossAsset,risk,ok,2500,2016-12-05,2026-12-04,0.9582043587984457,week,proxy
+57,xasset_vix,VIX,CrossAsset,risk,ok,2500,2017-02-15,2026-12-07,23.26,week,stable
+58,xasset_move_index,Treasury Rate Volatility Proxy,CrossAsset,risk,ok,2500,2016-12-06,2026-12-07,0.9566318031404049,week,proxy
 59,xasset_sp500,S&P 500,CrossAsset,equity_index,ok,2500,2016-12-27,2026-12-07,7222.54,week,stable
 60,xasset_nasdaq100,Nasdaq 100,CrossAsset,equity_index,ok,2500,2016-12-27,2026-12-07,644.16,week,stable
 61,xasset_msci_acwi,MSCI ACWI,CrossAsset,equity_index,ok,2500,2016-12-27,2026-12-07,149.98,week,stable
-62,xasset_btc_price_trend,BTC Price Trend,CrossAsset,crypto,ok,2303,2020-08-19,2026-12-08,47817.0,week,stable
-63,xasset_btc_dominance,BTC Dominance,CrossAsset,crypto,ok,1,2026-12-08,2026-12-08,55.297265903697465,week,proxy
-64,xasset_eth_btc,ETH/BTC,CrossAsset,crypto,ok,2303,2020-08-19,2026-12-08,0.030489156576113098,week,stable
-65,xasset_stablecoin_supply,Stablecoin Supply,CrossAsset,crypto_liquidity,ok,2500,2020-02-04,2026-12-08,279432990916.49,week,stable
-66,xasset_crypto_funding_rate,Crypto Funding Rate,CrossAsset,crypto_derivatives,ok,366,2025-12-08,2026-12-08,8.626052777777779e-06,week,stable
-67,xasset_crypto_open_interest,Crypto Open Interest,CrossAsset,crypto_derivatives,ok,1,2026-12-08,2026-12-08,3600900936.984461,week,proxy
-68,xasset_defi_tvl,DeFi TVL,CrossAsset,crypto_liquidity,ok,2500,2020-02-04,2026-12-08,58989706837.0,week,stable
+62,xasset_btc_price_trend,BTC Price Trend,CrossAsset,crypto,ok,2304,2020-08-19,2026-12-09,47374.0,week,stable
+63,xasset_btc_dominance,BTC Dominance,CrossAsset,crypto,ok,1,2026-12-09,2026-12-09,54.306258041505416,week,proxy
+64,xasset_eth_btc,ETH/BTC,CrossAsset,crypto,ok,2304,2020-08-19,2026-12-09,0.03019544936468403,week,stable
+65,xasset_stablecoin_supply,Stablecoin Supply,CrossAsset,crypto_liquidity,ok,2500,2020-02-04,2026-12-08,279387287559.89,week,stable
+66,xasset_crypto_funding_rate,Crypto Funding Rate,CrossAsset,crypto_derivatives,ok,366,2025-12-09,2026-12-09,9.492133333333334e-06,week,stable
+67,xasset_crypto_open_interest,Crypto Open Interest,CrossAsset,crypto_derivatives,ok,1,2026-12-09,2026-12-09,3534648414.54856,week,proxy
+68,xasset_defi_tvl,DeFi TVL,CrossAsset,crypto_liquidity,ok,2500,2020-02-04,2026-12-08,58796299884.0,week,stable
 69,xasset_hyg,HYG High Yield ETF,CrossAsset,credit,ok,2500,2016-12-27,2026-12-07,76.16,week,stable
 70,xasset_reit_index,REIT Index,CrossAsset,real_estate,ok,2500,2016-12-27,2026-12-07,96.25,week,stable
