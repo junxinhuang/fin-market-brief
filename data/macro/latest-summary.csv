@@ -60,12 +60,12 @@ priority,id,label,region,theme,status,points,first_date,latest_date,latest_value
 59,xasset_sp500,S&P 500,CrossAsset,equity_index,ok,2500,2017-01-03,2026-12-11,7066.17,week,stable
 60,xasset_nasdaq100,Nasdaq 100,CrossAsset,equity_index,ok,2500,2017-01-03,2026-12-11,640.57,week,stable
 61,xasset_msci_acwi,MSCI ACWI,CrossAsset,equity_index,ok,2500,2017-01-03,2026-12-11,146.69,week,stable
-62,xasset_btc_price_trend,BTC Price Trend,CrossAsset,crypto,ok,2307,2020-08-19,2026-12-12,47553.0,week,stable
-63,xasset_btc_dominance,BTC Dominance,CrossAsset,crypto,ok,1,2026-12-12,2026-12-12,54.306437491264816,week,proxy
-64,xasset_eth_btc,ETH/BTC,CrossAsset,crypto,ok,2307,2020-08-19,2026-12-12,0.030723613652135513,week,stable
-65,xasset_stablecoin_supply,Stablecoin Supply,CrossAsset,crypto_liquidity,ok,2500,2020-02-08,2026-12-12,280846430262.47,week,stable
-66,xasset_crypto_funding_rate,Crypto Funding Rate,CrossAsset,crypto_derivatives,ok,366,2025-12-12,2026-12-12,1.1244571428571429e-05,week,stable
-67,xasset_crypto_open_interest,Crypto Open Interest,CrossAsset,crypto_derivatives,ok,1,2026-12-12,2026-12-12,3538953364.5708795,week,proxy
-68,xasset_defi_tvl,DeFi TVL,CrossAsset,crypto_liquidity,ok,2500,2020-02-08,2026-12-12,59103283094.0,week,stable
+62,xasset_btc_price_trend,BTC Price Trend,CrossAsset,crypto,ok,2308,2020-08-19,2026-12-13,48401.0,week,stable
+63,xasset_btc_dominance,BTC Dominance,CrossAsset,crypto,ok,1,2026-12-13,2026-12-13,54.508274447017946,week,proxy
+64,xasset_eth_btc,ETH/BTC,CrossAsset,crypto,ok,2308,2020-08-19,2026-12-13,0.030678977918241722,week,stable
+65,xasset_stablecoin_supply,Stablecoin Supply,CrossAsset,crypto_liquidity,ok,2500,2020-02-09,2026-12-13,281070875954.5,week,stable
+66,xasset_crypto_funding_rate,Crypto Funding Rate,CrossAsset,crypto_derivatives,ok,366,2025-12-13,2026-12-13,4.820438888888889e-06,week,stable
+67,xasset_crypto_open_interest,Crypto Open Interest,CrossAsset,crypto_derivatives,ok,1,2026-12-13,2026-12-13,3586996884.1419,week,proxy
+68,xasset_defi_tvl,DeFi TVL,CrossAsset,crypto_liquidity,ok,2500,2020-02-09,2026-12-13,60002099631.0,week,stable
 69,xasset_hyg,HYG High Yield ETF,CrossAsset,credit,ok,2500,2017-01-03,2026-12-11,76.12,week,stable
 70,xasset_reit_index,REIT Index,CrossAsset,real_estate,ok,2500,2017-01-03,2026-12-11,94.86,week,stable
