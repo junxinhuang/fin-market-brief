@@ -1,6 +1,12 @@
 {
   "data": [
     {
+      "REPORT_DATE": "2026-11-01 00:00:00",
+      "TIME": "2026年11月份",
+      "BASE_SAME": 4.6,
+      "BASE_ACCUMULATE": 5.2
+    },
+    {
       "REPORT_DATE": "2026-10-01 00:00:00",
       "TIME": "2026年10月份",
       "BASE_SAME": 4.8,

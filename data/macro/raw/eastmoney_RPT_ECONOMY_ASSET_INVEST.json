@@ -1,6 +1,14 @@
 {
   "data": [
     {
+      "REPORT_DATE": "2026-11-01 00:00:00",
+      "TIME": "2026年11月份",
+      "BASE": 30283,
+      "BASE_SAME": -13.78,
+      "BASE_SEQUENTIAL": -1.39,
+      "BASE_ACCUMULATE": 395107
+    },
+    {
       "REPORT_DATE": "2026-10-01 00:00:00",
       "TIME": "2026年10月份",
       "BASE": 30709,
