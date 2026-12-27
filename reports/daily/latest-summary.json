@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-27",
-  "generatedAtBjt": "2026-12-27 15:12 北京时间(BJT)",
-  "fileName": "2026-12-27-1512-market-brief.html",
-  "outputPath": "reports/daily/2026-12-27-1512-market-brief.html",
-  "publicUrl": "https://junxinhuang.github.io/fin-market-brief/reports/daily/2026-12-27-1512-market-brief.html",
+  "date": "2026-12-28",
+  "generatedAtBjt": "2026-12-28 02:32 北京时间(BJT)",
+  "fileName": "2026-12-28-0232-market-brief.html",
+  "outputPath": "reports/daily/2026-12-28-0232-market-brief.html",
+  "publicUrl": "https://junxinhuang.github.io/fin-market-brief/reports/daily/2026-12-28-0232-market-brief.html",
   "relatedReports": {
     "macro": "https://junxinhuang.github.io/fin-market-brief/reports/macro/dashboard.html",
     "crypto": "https://junxinhuang.github.io/fin-market-brief/reports/crypto/daily/latest.html",
-    "market": "https://junxinhuang.github.io/fin-market-brief/reports/daily/2026-12-27-1512-market-brief.html"
+    "market": "https://junxinhuang.github.io/fin-market-brief/reports/daily/2026-12-28-0232-market-brief.html"
   },
   "reportSlot": "manual",
   "reportLabel": "手动补发",
