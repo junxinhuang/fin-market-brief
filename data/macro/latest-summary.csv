@@ -15,14 +15,14 @@ priority,id,label,region,theme,status,points,first_date,latest_date,latest_value
 14,us_oil_price,WTI Oil Price,US,commodities,ok,2500,2016-12-29,2026-12-29,80.9,week,stable
 15,us_unemployment_rate,Unemployment Rate,US,labor,ok,946,1948-01-01,2026-11-01,4.0,month,stable
 16,us_nonfarm_payrolls,Nonfarm Payrolls,US,labor,ok,1055,1939-01-01,2026-11-01,159209.0,month,stable
-17,us_initial_jobless_claims,Initial Jobless Claims,US,labor,ok,2500,1979-01-27,2026-12-19,181000.0,week,stable
+17,us_initial_jobless_claims,Initial Jobless Claims,US,labor,ok,2500,1979-02-03,2026-12-26,188000.0,week,stable
 18,us_m2_yoy,M2 YoY,US,liquidity,ok,815,1959-01-01,2026-11-01,23623.4,month,stable
 19,us_fed_balance_sheet,Fed Balance Sheet,US,liquidity,ok,1254,2002-12-18,2026-12-23,6758063.0,week,stable
 20,us_bank_reserves,Bank Reserves,US,liquidity,ok,1254,2002-12-18,2026-12-23,2950373.0,week,stable
-21,us_high_yield_spread,High Yield Spread,US,credit,ok,785,2023-12-31,2026-12-29,3.51,week,stable
+21,us_high_yield_spread,High Yield Spread,US,credit,ok,785,2024-01-02,2026-12-30,3.56,week,stable
 22,us_sp500_forward_pe,S&P 500 Valuation Proxy,US,equity_valuation,ok,38,2017-04-01,2026-07-01,1.8615977107256125,month,proxy
 23,us_sp500_eps_growth,Earnings Cycle Proxy: Corporate Profits YoY,US,equity_earnings,ok,315,1948-01-01,2026-07-01,18.14846927978555,quarter,proxy
-24,us_30y_mortgage_rate,30Y Mortgage Rate,US,real_estate,ok,2500,1979-02-02,2026-12-24,7.21,week,stable
+24,us_30y_mortgage_rate,30Y Mortgage Rate,US,real_estate,ok,2500,1979-02-09,2026-12-31,7.25,week,stable
 25,us_case_shiller_hpi,Case-Shiller Home Price Index,US,real_estate,ok,478,1987-01-01,2026-10-01,334.498,month,stable
 26,cn_tsf_stock_yoy,Aggregate Financing to Real Economy Stock YoY,China,credit,ok,114,2016-03-01,2026-11-01,7.0,month,stable
 27,cn_tsf_flow,Aggregate Financing Flow,China,credit,ok,136,2015-01-01,2026-04-01,6245.0,month,stable
@@ -55,17 +55,17 @@ priority,id,label,region,theme,status,points,first_date,latest_date,latest_value
 54,global_brent_oil,Brent Oil,Global,commodities,ok,2500,2017-02-20,2026-12-29,88.09,week,stable
 55,global_copper_price,Copper Price,Global,commodities,ok,419,1992-01-01,2026-11-01,13108.5580952381,month,stable
 56,xasset_gold_price,Gold Price,CrossAsset,precious_metals,ok,2500,2017-01-05,2026-12-15,339.13,week,stable
-57,xasset_vix,VIX,CrossAsset,risk,ok,2500,2017-03-09,2026-12-29,15.55,week,stable
+57,xasset_vix,VIX,CrossAsset,risk,ok,2500,2017-03-10,2026-12-30,16.82,week,stable
 58,xasset_move_index,Treasury Rate Volatility Proxy,CrossAsset,risk,ok,2500,2016-12-28,2026-12-29,0.8728981535326327,week,proxy
 59,xasset_sp500,S&P 500,CrossAsset,equity_index,ok,2500,2017-01-20,2026-12-30,7331.44,week,stable
 60,xasset_nasdaq100,Nasdaq 100,CrossAsset,equity_index,ok,2500,2017-01-05,2026-12-15,626.53,week,stable
 61,xasset_msci_acwi,MSCI ACWI,CrossAsset,equity_index,ok,2500,2017-01-05,2026-12-15,142.51,week,stable
-62,xasset_btc_price_trend,BTC Price Trend,CrossAsset,crypto,ok,2326,2020-08-19,2026-12-31,51263.0,week,stable
-63,xasset_btc_dominance,BTC Dominance,CrossAsset,crypto,ok,1,2026-12-31,2026-12-31,55.202195334600304,week,proxy
-64,xasset_eth_btc,ETH/BTC,CrossAsset,crypto,ok,2326,2020-08-19,2026-12-31,0.03210370254769615,week,stable
-65,xasset_stablecoin_supply,Stablecoin Supply,CrossAsset,crypto_liquidity,ok,2500,2020-02-27,2026-12-31,278660694518.85,week,stable
-66,xasset_crypto_funding_rate,Crypto Funding Rate,CrossAsset,crypto_derivatives,ok,366,2025-12-31,2026-12-31,1.25e-05,week,stable
-67,xasset_crypto_open_interest,Crypto Open Interest,CrossAsset,crypto_derivatives,ok,1,2026-12-31,2026-12-31,4176842251.621504,week,proxy
-68,xasset_defi_tvl,DeFi TVL,CrossAsset,crypto_liquidity,ok,2500,2020-02-27,2026-12-31,61408800311.0,week,stable
+62,xasset_btc_price_trend,BTC Price Trend,CrossAsset,crypto,ok,2326,2020-08-19,2026-12-31,49260.0,week,stable
+63,xasset_btc_dominance,BTC Dominance,CrossAsset,crypto,ok,1,2026-12-31,2026-12-31,54.48495244122886,week,proxy
+64,xasset_eth_btc,ETH/BTC,CrossAsset,crypto,ok,2326,2020-08-19,2026-12-31,0.03220056841250508,week,stable
+65,xasset_stablecoin_supply,Stablecoin Supply,CrossAsset,crypto_liquidity,ok,2500,2020-02-27,2026-12-31,278620742515.66,week,stable
+66,xasset_crypto_funding_rate,Crypto Funding Rate,CrossAsset,crypto_derivatives,ok,366,2025-12-31,2026-12-31,1.073763492063492e-05,week,stable
+67,xasset_crypto_open_interest,Crypto Open Interest,CrossAsset,crypto_derivatives,ok,1,2026-12-31,2026-12-31,4204825865.078321,week,proxy
+68,xasset_defi_tvl,DeFi TVL,CrossAsset,crypto_liquidity,ok,2500,2020-02-27,2026-12-31,60495655386.0,week,stable
 69,xasset_hyg,HYG High Yield ETF,CrossAsset,credit,ok,2500,2017-01-05,2026-12-15,76.07,week,stable
 70,xasset_reit_index,REIT Index,CrossAsset,real_estate,ok,2500,2017-01-05,2026-12-15,94.62,week,stable
