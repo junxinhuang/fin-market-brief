@@ -1,6 +1,14 @@
 {
   "data": [
     {
+      "REPORT_DATE": "2026-12-01 00:00:00",
+      "TIME": "2026年12月份",
+      "MAKE_INDEX": 49.5,
+      "MAKE_SAME": -1.19760479,
+      "NMAKE_INDEX": 50,
+      "NMAKE_SAME": -0.39840637
+    },
+    {
       "REPORT_DATE": "2026-11-01 00:00:00",
       "TIME": "2026年11月份",
       "MAKE_INDEX": 49.4,
