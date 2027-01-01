@@ -1,21 +1,21 @@
 {
-  "date": "2027-01-01",
-  "generatedAtBjt": "2027-01-01 04:34 北京时间(BJT)",
-  "fileName": "2027-01-01-0434-market-brief.html",
-  "outputPath": "reports/daily/2027-01-01-0434-market-brief.html",
-  "publicUrl": "https://junxinhuang.github.io/fin-market-brief/reports/daily/2027-01-01-0434-market-brief.html",
+  "date": "2027-01-02",
+  "generatedAtBjt": "2027-01-02 04:54 北京时间(BJT)",
+  "fileName": "2027-01-02-0454-market-brief.html",
+  "outputPath": "reports/daily/2027-01-02-0454-market-brief.html",
+  "publicUrl": "https://junxinhuang.github.io/fin-market-brief/reports/daily/2027-01-02-0454-market-brief.html",
   "relatedReports": {
     "macro": "https://junxinhuang.github.io/fin-market-brief/reports/macro/dashboard.html",
     "crypto": "https://junxinhuang.github.io/fin-market-brief/reports/crypto/daily/latest.html",
-    "market": "https://junxinhuang.github.io/fin-market-brief/reports/daily/2027-01-01-0434-market-brief.html"
+    "market": "https://junxinhuang.github.io/fin-market-brief/reports/daily/2027-01-02-0454-market-brief.html"
   },
   "reportSlot": "manual",
   "reportLabel": "手动补发",
-  "headline": "PPI(生产者价格指数)偏热削弱降息交易，市场主线变成“科技韧性对抗通胀粘性”。BTC 已接近/站上 4小时 VWAP，短线从偏空转为震荡修复；若资金费率走高但价格不跟，仍要防回落。 黄金短线反弹主要来自避险和美元波动，但 PPI 偏热意味着实际利率压力未解除。",
+  "headline": "PPI(生产者价格指数)偏热削弱降息交易，市场主线变成“科技韧性对抗通胀粘性”。BTC 未有效站稳 4小时 VWAP，反弹仍按弱修复处理；PPI 偏热使中期风险偏好承压。 黄金短线反弹主要来自避险和美元波动，但 PPI 偏热意味着实际利率压力未解除。",
   "turns": [
-    "加密：BTC 49,264，4小时 VWAP 49,210，中性观察。",
+    "加密：BTC 48,690，4小时 VWAP 49,314，弱修复 / 未反转。",
     "宏观：CPI 状态为已发布；CPI 压力仍不低，降息交易难以单靠一次数据完全打开，风险资产反弹需要二次确认。",
-    "美股：SPY -0.89%，QQQ -1.07%，SMH -1.50%。科技和半导体动能不足，通胀粘性会放大回撤风险。",
-    "黄金：GLD +1.58%，7个交易日 -2.26%。"
+    "美股：SPY -0.85%，QQQ -1.06%，SMH -1.40%。科技和半导体动能不足，通胀粘性会放大回撤风险。",
+    "黄金：GLD +1.44%，7个交易日 -1.34%。"
   ]
 }
